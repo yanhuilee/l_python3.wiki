@@ -77,5 +77,4 @@ const itemsCopy = [...items]
 存取器
 事件
 jQuery
-ECMAScript 5 兼容性
 ECMAScript 6 编码规范
